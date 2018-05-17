@@ -10,8 +10,8 @@ To run any of the programs on the Cozmo App, please follow the followings steps.
 
 3) Please refer to the following screenshots on how to open a program with the Cozmo App. Each program is in a separate directory, and is accompanied with a README file.
 
-<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/gitrepo.png" width="23%">&nbsp;
-<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/directories.png" width="23%">&nbsp;
-<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/exampleprogram.png" width="23%">&nbsp;
-<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/copytocozmo.png" width="23%">
+<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/gitrepo.png" width="24%">&nbsp;
+<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/directories.png" width="24%">&nbsp;
+<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/exampleprogram.png" width="24%">&nbsp;
+<img src="https://github.com/hiamitabha/cozmocodelab/raw/master/images/copytocozmo.png" width="24%">
 
